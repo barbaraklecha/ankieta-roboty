@@ -14,9 +14,9 @@ const CONFIG = {
   LICZBA_WARUNKOW: 8,
 
   // 3. Dane kontaktowe pokazywane w zgodzie i na końcu ankiety.
-  BADACZ: "[Imię i nazwisko], student/ka [kierunek], [nazwa uczelni]",
-  PROMOTOR: "[tytuł, imię i nazwisko promotora]",
-  EMAIL: "[adres e-mail do kontaktu]",
+  BADACZ: "Barbara Klecha, studentka kierunku Psychologia i informatyka, Uniwersytet SWPS",
+  PROMOTOR: "dr Konrad Maj",
+  EMAIL: "bklecha@st.swps.edu.pl",
 
   // 4. Słowo pokazywane na filmie testowym (filmy/test.mp4). Jeśli podmienisz film, zmień też słowo.
   SLOWO_TESTOWE: "LAS",
