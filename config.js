@@ -6,7 +6,7 @@ const CONFIG = {
   // 1. Wklej tutaj 12-znakowe ID eksperymentu z DataPipe (pipe.jspsych.org).
   //    Dopóki jest puste, strona działa w TRYBIE TESTOWYM (dane nie trafiają do OSF,
   //    tylko pobierają się na Twój komputer na końcu ankiety).
-  DATAPIPE_ID: "",
+  DATAPIPE_ID: "wTRLr8JXSmri",
 
   // 2. Liczba warunków ustawiona w DataPipe ("Number of conditions"). Zostaw 8:
   //    2 grupy wyglądu (humanoid / maszyna) × 2 przypisania autonomii (dom autonomiczny
